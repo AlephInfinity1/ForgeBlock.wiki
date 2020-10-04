@@ -35,6 +35,9 @@ WIP
 ### Skill XP Boosts
 The below skills boosts the player's skill XP gain.
 
+<details>
+    <summary>Click to expand</summary>
+
 | **Stat**                  | **Default Player Value** | **Effects**                       | **Bound**  |
 |---------------------------|--------------------------|-----------------------------------|------------|
 | All Skills XP Boost       | 0%                       | Increases XP gain for all skills. | [-100%, ∞) |
@@ -46,3 +49,5 @@ The below skills boosts the player's skill XP gain.
 | Enchanting Skill XP Boost | 0%                       | Increases XP gain for enchanting. | [-100%, ∞) |
 | Alchemy Skill XP Boost    | 0%                       | Increases XP gain for alchemy.    | [-100%, ∞) |
 | Taming Skill XP Boost     | 0%                       | Increases XP gain for taming.     | [-100%, ∞) |
+
+</details>
