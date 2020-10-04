@@ -12,7 +12,7 @@ The below stats are integral to the player's performance in a game and are a goo
 | Strength            | 0                        | Increases both the player's base damage and the final damage dealt.               | [0, ∞)                                                  | Offensive |
 | Speed               | 100%                     | Increases the player's movement speed.                                            | Default [0%, 400%], can be increased by armour and pets | Misc      |
 | Crit Chance         | 30%                      | Increases the chance for an attack to be a *critical hit*.                        | [0%, 100%]                                              | Offensive |
-| Crit Damage         | 50%                      | Multiplies the damage on a critical attack.                                       | [0%, ∞)                                                 | Offensive |
+| Crit Damage         | 50%                      | Multiplies the damage on a critical attack.                                       | (-∞, ∞)                                                 | Offensive |
 | Bonus Attack Speed  | 0%                       | Increases the player's attacking speed.                                           | (-100%, ∞)                                              | Offensive |
 | Intelligence        | 0                        | Increases the player's mana pool and spell damage.                                | (∞, ∞)                                                  | Misc      |
 | Sea Creature Chance | 0%                       | Increases the player's probability of summoning a sea creature when fishing (NYI) | [0%, 100%]                                              | Offensive |
@@ -27,3 +27,22 @@ The below stats are integral to the player's performance in a game and are a goo
 These stats all perform very specific tasks and are usually trivial.
 
 WIP
+
+### Generic Stats
+
+WIP
+
+### Skill XP Boosts
+The below skills boosts the player's skill XP gain.
+
+| **Stat**                  | **Default Player Value** | **Effects**                       | **Bound**  |
+|---------------------------|--------------------------|-----------------------------------|------------|
+| All Skills XP Boost       | 0%                       | Increases XP gain for all skills. | [-100%, ∞) |
+| Farming Skill XP Boost    | 0%                       | Increases XP gain for farming.    | [-100%, ∞) |
+| Mining Skill XP Boost     | 0%                       | Increases XP gain for mining.     | [-100%, ∞) |
+| Combat Skill XP Boost     | 0%                       | Increases XP gain for combat.     | [-100%, ∞) |
+| Foraging Skill XP Boost   | 0%                       | Increases XP gain for foraging.   | [-100%, ∞) |
+| Fishing Skill XP Boost    | 0%                       | Increases XP gain for fishing.    | [-100%, ∞) |
+| Enchanting Skill XP Boost | 0%                       | Increases XP gain for enchanting. | [-100%, ∞) |
+| Alchemy Skill XP Boost    | 0%                       | Increases XP gain for alchemy.    | [-100%, ∞) |
+| Taming Skill XP Boost     | 0%                       | Increases XP gain for taming.     | [-100%, ∞) |
