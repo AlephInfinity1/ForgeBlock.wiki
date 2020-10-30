@@ -18,6 +18,7 @@ The below stats are integral to the player's performance in a game and are a goo
 | Sea Creature Chance | 0%                       | Increases the player's probability of summoning a sea creature when fishing (NYI) | [0%, 100%]                                              | Offensive |
 | Magic Find          | 0%                       | Increases the player's probability of finding a rare drop.                        | (∞, ∞)                                                  | Misc      |
 | Pet Luck            | 0%                       | Increases the player's probability of finding a pet drop.                         | (∞, ∞)                                                  | Misc      |
+| Ferocity | 0 | Increases the number of strikes per hit (100 per extra hit), as well as a chance of getting another strike. | (0, ∞) | Offensive |
 
 **Notes**:
 - Speed is scaled down by 1000 in the game's code (100% speed is actually 0.1 speed).
