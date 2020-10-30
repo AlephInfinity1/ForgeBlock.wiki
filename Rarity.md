@@ -16,4 +16,4 @@
 
 # Customising Rarity Colours (Client-side)
 
-WIP
+Rarity colours can be customised in the client-side through editing the forgeblock-client.toml file in the config folder under the Minecraft folder. This change is client-side only and will not affect gameplay in any aspect whatsoever.
